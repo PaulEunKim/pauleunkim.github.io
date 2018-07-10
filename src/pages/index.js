@@ -1,12 +1,12 @@
 import React from 'react'
 import Link from 'gatsby-link'
 import Container from '../components/container.js'
-import styles from './index.module.css'
 import imgBlack from '../img/graphBlack.png'
 import imgWhite from '../img/graphWhite.png'
 import imgCircle from '../img/graphCircle.png'
 import imgArrow from '../img/graphArrow.png'
 import imgTable from '../img/table.png'
+import styles from './index.module.css'
 
 const IndexPage = () => (
 
@@ -24,15 +24,14 @@ const IndexPage = () => (
           <div className={styles.paragraph}>
             트레이딩 볼륨이 올라가면 수수료를 낮춰준다는 회사들의 광고에 무리하게 사이즈를 키워 단타로 투자하다 손실이 났던 적은 있으신가요?
           </div>
-        <div className={styles.paragraph}>
-          시작할 때에 $1,000 $2,000 금액 정도는 연습용이라 생각하고 레버리지를 크게 사용하며 잃어 봤자 천 불 이천 불이라는 생각으로 투자하셨겠지요? 포렉스 트레이딩 혹은 선물거래를 하며 손실이 나셨던 분들, 본인이 터득한 비법, 많은 시간을 투자하며 공부한 기술적 분석과 근본적 분석을 등등, 수고하셨습니다만 이때까지 어떻게 하면 돈을 잃는지 어떻게 하면 좀 더 분석적으로 돈을 잃을 수 있는지, 돈 잃는 방법을 배워온 시간일지 모릅니다. 지금까지 돈을 잃고 있거나 아직 관심만 있고, 시작하지 못한 분들께 저는 지금부터 3가지를 말씀드릴 것입니다.
+        <div className={styles.paragraph}>  봤자 천 불 이천 불이라는 생각으로 투자하셨겠지요? 포렉스 트레이딩 혹은 선물거래를 하며 손실이 나셨던 분들, 본인이 터득한 비법, 많은 시간을 투자하며 공부한 기술적 분석과 근본적 분석을 등등, 수고하셨습니다만 이때까지 어떻게 하면 돈을 잃는지 어떻게 하면 좀 더 분석적으로 돈을 잃을 수 있는지, 돈 잃는 방법을 배워온 시간일지 모릅니다. 지금까지 돈을 잃고 있거나 아직 관심만 있고, 시작하지 못한 분들께 저는 지금부터 3가지를 말씀드릴 것입니다.
         </div>
         <div className={styles.paragraph}>
           트레이딩은 제대로 된 길로 가야 합니다. 이때까지 열심히 수업료를 내고 많은 시간을 들여서 잘못된 길을 찾아서 갔을지 모릅니다. 외환거래로 혹은 선물투자로 실패하셨다면 분명한 이유가 있고 그렇다고 모두가 성공하는 트레이더가 될 수 없습니다. 외환거래 그리고 선물거래는 위험한 거래 시장입니다. 하지만 바른길, 옳바른 트레이딩 방법으로 실패는 줄일 수 있습니다.
         </div>
         <div className={styles.paragraphHeader}>첫번재 - STOP LOSS 세팅 방법</div>
         <div className={styles.paragraph}>
-          이때까지 외환 투자나 선물투자에서 손실을 제한하고자 스탑 오더를 넣었지만 스탑만 치고 다시 올라가는 일들이 허다하기 때문에 스탑 오더를 사용하는 것보다 스탑 오더와 비슷한 역할을 하는 put or buy option을 사는 것입니다. 많은 분이 옵션이라고 하면 위험한 투자를 생각하는데 그것은 공매도(short selling) 때문에 그런 부정적인 인식이 있는 것이고 put이나 call을 사는 option 투자는 처음 내는 premium이라는 금액이 RISK의 전부인 투자 기법입니다. 외환 투자에는 옵션이 없습니다, 그래서 외환투자를하시는분이 효과적으로 트레이딩을 하시려면 선물거래구좌도 함께 가지고 계시면서 필요할 때에 선물거래구좌에서 currency 선물 마켓에서 해당 currency 옵션을 사면서 그것으로 stop order를 대신하는것입니다.        </div>
+          이때까지 외환 투자나 선물투자에서 손실을 제한하고자 스탑 오더를 넣었지만 스탑만 치고 다시 올라가는 일들이 허다하기 때문에 스탑 오더를 사용하는 것보다 스탑 오더와 비슷한 역할을 하는 put or call option을 사는 것입니다. 많은 분이 옵션이라고 하면 위험한 투자를 생각하는데 그것은 공매도(short selling) 때문에 그런 부정적인 인식이 있는 것이고 put이나 call을 사는 option 투자는 처음 내는 premium이라는 금액이 RISK의 전부인 투자 기법입니다. 외환 투자에는 옵션이 없습니다, 그래서 외환투자를하시는분이 효과적으로 트레이딩을 하시려면 선물거래구좌도 함께 가지고 계시면서 필요할 때에 선물거래구좌에서 currency 선물 마켓에서 해당 currency 옵션을 사면서 그것으로 stop order를 대신하는것입니다.        </div>
         <div className={styles.paragraph}>
           이것은 유로달러 옵션으로 스탑 오더를 대신 해서 리스크를 줄이고 플레이를 할 수 있는 방법입니다.
         </div>
@@ -82,16 +81,6 @@ const IndexPage = () => (
         </table>
         <div className={styles.paragraph}>
           위의 lot size대로 트레이딩 하시는 걸 추천합니다. 여기서 나의 재정 상태는 아주 충분하고 최대한의 RISK를 가지고 싶다, 아니면 금방이라도 내 돈이 다 없어져도 괜찮다 하시는 분들은 위의 lot size에서 2배까지 하셔도 됩니다. 기본적으로 지켜져야 하지만 많은 사람에게 알려지지 않고 실행하지 못하는 내용을 적어보았습니다. 외환거래 혹은 선물 거래는 전문 트레이더에게 체계적으로 배워서 해야 합니다.
-        </div>
-        <div className={styles.paragraph}>
-        Matt Kang<br/>
-        Futures and Forex Senior Representative at Cannon Trading Company in Beverly Hills<br/>
-        Former Branch Manager at Kingsview Asset Management<br/>
-        Former Institutional Forex Trader<br/>
-        NFA ID: 0478163<br/>
-        Address: 9301 Wilshire Blvd. Suite #515<br/>
-        Beverly Hills, CA 90210<br/>
-        310-859-9572<br/>
         </div>
       </div>
     </Container>
