@@ -20,6 +20,7 @@ const Footer = () => (
       </div>
       <div className={styles.item1item2}>
         <b>Matt</b> Kang
+        <div><span className={styles.item1item3}>NFA ID 0478163</span></div>
       </div>
     </div>
     <div className={styles.item2}>
@@ -36,18 +37,6 @@ const Footer = () => (
           </div>
           <div className={styles.subtitle}>
            Cannon Trading Company
-          </div>
-          <div className={styles.content}>
-            Branch Manager
-          </div>
-          <div className={styles.subtitle}>
-            Kingsview Asset Management
-          </div>
-          <div className={styles.content}>
-            Forex Trader
-          </div>
-          <div className={styles.subtitle}>
-            Institutionally, Individually
           </div>
         </div>
       </div>

@@ -28,6 +28,7 @@
     height: 162px;
 }
 
+
 .item1item1 {
     padding-left: 45px;
     padding-top: 25px;
@@ -38,6 +39,10 @@
     font-size: 64px;
     padding-left: 45px;
     align-self:center;
+}
+
+.item1item3 {
+    font-size: 18px;
 }
 
 .item3 {
