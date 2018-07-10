@@ -28,6 +28,7 @@ const Footer = () => (
 
       </div>
     </div>
+
       <div className={styles.item3}>
           <img src={experience} className={styles.item3item1}>
           </img>
