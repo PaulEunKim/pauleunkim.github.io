@@ -11,10 +11,9 @@ import number from '../icon/number.png'
 import profile from '../icon/profile.png'
 
 const Footer = () => (
-  <div
-    className={styles.container}
-  >
-    <div className={styles.item1}>
+  <div>
+
+    <div className={styles.profile}>
       <div className={styles.item1item1}>
         <img src={profile}></img>
       </div>
@@ -23,38 +22,51 @@ const Footer = () => (
         <div><span className={styles.item1item3}>NFA ID 0478163</span></div>
       </div>
     </div>
-    <div className={styles.item2}>
-      <div>
 
-      </div>
-    </div>
+    <div className={styles.item1}>
 
-      <div className={styles.item3}>
+        <div className={styles.secondItem}>
           <img src={experience} className={styles.item3item1}>
           </img>
-        <div>
-          <div className={styles.content}>
-            Futures/Forex Senior Representative
-          </div>
-          <div className={styles.subtitle}>
-           Cannon Trading Company
-          </div>
-        </div>
-      </div>
-      <div className={styles.item4}>
-        <div>
-          <div className={styles.item4item1}><img src={number}></img></div>
-          <div className={styles.item4item1}><img src={address}></img></div>
-        </div>
-        <div>
-          <div className={styles.item4item2text1}>310-859-9572
-          </div>
-          <div className={styles.item4item2text2}>9301 Wilshire Blvd. Suite #515<br/>
-            Beverly Hills, CA 90210
+          <div className={styles.padding}>
+            <div className={styles.content}>
+              Futures/Forex Senior Representative
+            </div>
+            <div className={styles.subtitle}>
+              Cannon Trading Company
+            </div>
           </div>
         </div>
+
+        <div className={styles.item4}>
+          <div>
+            <div className={styles.item4item1}><img src={number}></img></div>
+            <div className={styles.item4item1}><img src={address}></img></div>
+          </div>
+          <div>
+            <div className={styles.item4item2text1}>310-859-9572
+            </div>
+            <div className={styles.item4item2text2}>9301 Wilshire Blvd. Suite #515<br/>
+              Beverly Hills, CA 90210
+            </div>
+          </div>
+        </div>
+
+
     </div>
+
+
   </div>
+
+  //
+  // <div className={styles.container}>
+  //
+  //   //item3
+
+  //
+  //   //item4
+
+  // </div>
 )
 
 export default Footer
