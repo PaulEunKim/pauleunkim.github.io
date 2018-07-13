@@ -2,7 +2,6 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="ea89c710-9462-4406-9363-8606ce8c2c6c" name="Default" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/components/footer.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/footer.js" afterDir="false" />
     </list>
     <ignored path="$PROJECT_DIR$/.tmp/" />
@@ -62,8 +61,8 @@
       <file leaf-file-name="footer.js" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/src/components/footer.js">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="154">
-              <caret line="56" column="8" selection-start-line="56" selection-start-column="8" selection-end-line="56" selection-end-column="8" />
+            <state relative-caret-position="595">
+              <caret line="85" column="188" selection-start-line="85" selection-start-column="188" selection-end-line="85" selection-end-column="188" />
               <folding>
                 <element signature="e#0#25#0" expanded="true" />
                 <element signature="e#80#121#0" expanded="true" />
@@ -206,12 +205,12 @@
       <workItem from="1531201289616" duration="3138000" />
       <workItem from="1531253634205" duration="4997000" />
       <workItem from="1531358996794" duration="598000" />
-      <workItem from="1531503914761" duration="651000" />
+      <workItem from="1531503914761" duration="884000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="9384000" />
+    <option name="totallyTimeSpent" value="9617000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="0" y="23" width="1280" height="777" extended-state="0" />
@@ -444,8 +443,8 @@
     </entry>
     <entry file="file://$PROJECT_DIR$/src/components/footer.js">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="154">
-          <caret line="56" column="8" selection-start-line="56" selection-start-column="8" selection-end-line="56" selection-end-column="8" />
+        <state relative-caret-position="595">
+          <caret line="85" column="188" selection-start-line="85" selection-start-column="188" selection-end-line="85" selection-end-column="188" />
           <folding>
             <element signature="e#0#25#0" expanded="true" />
             <element signature="e#80#121#0" expanded="true" />
