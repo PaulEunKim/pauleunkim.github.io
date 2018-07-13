@@ -37,6 +37,9 @@ const IndexPage = () => (
         </div>
         <img src={imgTable}>
         </img>
+        <div className={styles.paragraph}>
+          Note about stops: THE PLACEMENT OF CONTINGENT ORDERS BY YOU OR YOUR TRADING ADVISOR, SUCH AS A ‘‘STOP-LOSS’’ OR ‘‘STOP-LIMIT’’ ORDER, WILL NOT NECESSARILY LIMIT YOUR LOSSES TO THE INTENDED AMOUNTS, SINCE MARKET CONDITIONS MAY MAKE IT IMPOSSIBLE TO EXECUTE SUCH ORDERS.
+        </div>
         <div className={styles.paragraphHeader}>두번째- 트레이딩 디렉션 관련</div>
         <div className={styles.paragraph}>
           Day-Trading 마켓 변동에 따라서 갔다가 갔다가 하루에 수십번씩 트레이딩 하시는 분들 많은데요 지금 당장 그만두시길 바랍니다. 마켓은 기간이 짧으면 짧을수록 예측하고 트레이딩 하기가 더 힘들어집니다. 그리고 정 초단타 트레이딩을 하고 싶어 하시는 분들은 지난 4주간의 일일 도표 보고 올라가는 장인지 내려가는 장인지 판단하고 long 이나 short 양쪽 방향으로 트레이딩 하는 것이 아니라 한 방향 쪽으로만 트레이딩 하셔야 합니다.
