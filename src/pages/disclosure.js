@@ -7,7 +7,8 @@ const Disclosure = () => (
     <div className={styles.paragraph}>
     Full Past performance is not necessarily indicative of future results. The risk of loss in trading commodity interests can be substantial. You should therefore carefully consider whether such trading is suitable for you in light of your financial condition. The placement of contingent orders by you or your trading advisor, such as a “stop-loss” or “stop-limit” order, will not necessarily limit your losses to the intended amounts, since market conditions may make it impossible to execute such orders. The high degree of leverage that is often obtainable in commodity interest trading can work against you as well as for you. The use of leverage can lead to large losses as well as gains.
     </div>
-    <div className={styles.paragraph}>
+      <br/>
+    <div className={styles.korean}>
     과거 실적이 반드시 미래 결과를 나타내는 것은 아닙니다. 상품 거래 이익의 손실 위험이 상당 할 수 있습니다. 그러므로 재무 상황에 비추어 그러한 거래가 귀하에게 적합한지 주의 깊게 고려해야합니다. "stop-loss"또는 "stop-limit"주문과 같은 귀하 또는 중개인 또는 투자 고문의 조건부 주문의 배치는 시장 상황에 따라 실행을 불가능하게 할 수 있으므로 손실을 의도 한 금액으로 제한하지 않습니다. 레버리지를 사용하면 큰 이익이 발생될 수도 있지만 큰 손해가 발생 할 수도 있습니다.
 
     위험 경고
