@@ -110,5 +110,9 @@
 
 /* disclosure */
 .disclosure {
+    padding-top:20px;
+    padding-bottom:20px;
+    background-color: #fafafa;
     text-align: center;
+    font-size:12px;
 }

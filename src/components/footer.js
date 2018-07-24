@@ -57,9 +57,7 @@ const Footer = () => (
 
     </div>
     <div className={styles.disclosure}>
-      Trading futures and options involves substantial risk of loss and is not suitable for all investors. <Link to="/disclosure">Full Disclosure</Link>
-    </div>
-    <div className={styles.disclosure}>
+      Trading futures and options involves substantial risk of loss and is not suitable for all investors. <Link to="/disclosure">Full Disclosure</Link> <br/>
       선물, 포렉스 및 옵션 투자는 손실 위험이 크며 모든 투자자에게 적합 하지 않을 수 있습니다. <Link to="/disclosure">전체 위험 공시</Link>
     </div>
   </div>
