@@ -111,7 +111,6 @@
 
 /* disclosure */
 .disclosure {
-    padding-top:20px;
     padding-bottom:20px;
     background-color: #fafafa;
     text-align: center;
@@ -122,12 +121,12 @@
     background-color: #fafafa;
     display: flex;
     height: 150px;
-    justify-content: center;
+    justify-content: space-evenly;
 }
 
 .map {
     display: flex;
     justify-content: space-evenly;
     background-color: #fafafa;
-    padding-bottom: 75px;
+    padding-bottom: 50px;
 }
