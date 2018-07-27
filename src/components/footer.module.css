@@ -27,6 +27,8 @@
     display: grid;
     grid-template-columns: 175px 195px;
     padding-right: 50px;
+    background-color: #fafafa;
+    justify-content: center;
 }
 
 /* top row */
@@ -51,6 +53,11 @@
 .item3 {
     display: grid;
     grid-template-columns: 105px 210px;
+}
+
+.address {
+    display:grid;
+    grid-template-columns: 50px 210px;
 }
 
 .secondItem {
@@ -92,9 +99,7 @@
 }
 
 /* top row */
-.item3, .item4 {
-    height: 317px;
-}
+
 
 @media only screen and (max-width: 570px) {
     .item1item2 {
@@ -114,7 +119,15 @@
 }
 
 .contact1 {
+    background-color: #fafafa;
     display: flex;
-    height: 200px;
+    height: 150px;
+    justify-content: center;
 }
 
+.map {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #fafafa;
+    padding-bottom: 75px;
+}

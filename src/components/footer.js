@@ -4,11 +4,11 @@ import styles from './footer.module.css'
 import Link from 'gatsby-link'
 
 /* icons */
-import address from '../icon/address.png'
 import experience from '../icon/experience.png'
 import number from '../icon/number.png'
 import profile from '../icon/profile.png'
-import gmail from '../icon/gmail.png'
+import mail from '../icon/mail.png'
+import marker from '../icon/marker.png'
 
 const Footer = () => (
   <div>
@@ -16,19 +16,19 @@ const Footer = () => (
 
 
 
+    <div className={styles.profile}>
+      <div className={styles.item1item1}>
+        <img src={profile}></img>
+      </div>
+      <div className={styles.item1item2}>
+        <b>Matt</b> Kang
+        <div><span className={styles.item1item3}>NFA ID 0478163</span></div>
+      </div>
+    </div>
 
 
     <div className={styles.contact1}>
 
-      <div className={styles.profile}>
-        <div className={styles.item1item1}>
-          <img src={profile}></img>
-        </div>
-        <div className={styles.item1item2}>
-          <b>Matt</b> Kang
-          <div><span className={styles.item1item3}>NFA ID 0478163</span></div>
-        </div>
-      </div>
 
       <div className={styles.secondItem}>
         <img src={experience} className={styles.item3item1}>
@@ -53,14 +53,26 @@ const Footer = () => (
       </div>
 
       <div className={styles.item4}>
-        <div className={styles.item4item1}><img src={gmail}></img></div>
+        <div className={styles.item4item1}><img src={mail}></img></div>
         <div className={styles.item4item2text2}>matt@cannontrading.com</div>
       </div>
 
-
-
     </div>
 
+    <div className={styles.map}>
+
+      <div className={styles.address}>
+        <img src={marker} className={styles.item3item1}>
+        </img>
+        <div className={styles.padding}>
+          <div className={styles.content}>
+            9301 Wilshire Blvd. Suite #515<br/>
+            Beverly Hills, CA 90210
+          </div>
+        </div>
+      </div>
+
+    </div>
 
     <div className={styles.disclosure}>
       Trading futures and options involves substantial risk of loss and is not suitable for all investors. <Link to="/disclosure">Full Disclosure</Link> <br/>
