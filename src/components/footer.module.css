@@ -10,23 +10,23 @@
 }
 
 .content {
-    font-size: 20px;
-    padding-top: 42px;
+    font-size: 16px;
+    padding-top: 60px;
 }
 
 .subtitle {
     padding-top: 4px;
-    font-size: 14px;
+    font-size: 12px;
 }
 
 .content,.subtitle {
     font-family:AppleGothic;
-    padding-left: 50px;
 }
 
 .profile {
     display: grid;
-    grid-template-columns: 175px auto;
+    grid-template-columns: 175px 195px;
+    padding-right: 50px;
 }
 
 /* top row */
@@ -39,9 +39,9 @@
 
 .item1item2 {
     font-family:AppleGothic;
-    font-size: 64px;
-    padding-left: 45px;
-    align-self:center;
+    font-size: 36px;
+    padding-left: 20px;
+    padding-top: 65px;
 }
 
 .item1item3 {
@@ -50,12 +50,12 @@
 
 .item3 {
     display: grid;
-    grid-template-columns: 105px auto;
+    grid-template-columns: 105px 210px;
 }
 
 .secondItem {
     display:grid;
-    grid-template-columns: 75px auto;
+    grid-template-columns: 50px 210px;
 }
 
 .thirdItem {
@@ -64,35 +64,31 @@
 }
 
 .item3item1 {
-    justify-self: end;
-    padding-top: 35px;
+    padding-top: 60px;
 }
 
 .item4 {
     display: grid;
-    grid-template-columns: 155px auto;
+    grid-template-columns: 50px 210px;
 }
 
 .item4item1{
-    padding-top: 35px;
-    justify-self: end;
-    padding-left: 50px;
+    padding-top: 60px;
 }
 
 .padding {
-    padding-left: 30px;
 }
 
 .item4item2text1 {
     font-family:AppleGothic;
-    font-size: 20px;
-    padding-top: 45px;
+    font-size: 16px;
+    padding-top: 60px;
 }
 
 .item4item2text2 {
     font-family:AppleGothic;
-    font-size: 20px;
-    padding-top: 80px;
+    font-size: 16px;
+    padding-top: 60px;
 }
 
 /* top row */
@@ -116,3 +112,9 @@
     text-align: center;
     font-size:12px;
 }
+
+.contact1 {
+    display: flex;
+    height: 200px;
+}
+
