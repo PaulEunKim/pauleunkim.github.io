@@ -106,7 +106,7 @@
         font-size: 44px;
         line-height: 55px;
     }
-    
+
 }
 
 /* disclosure */
@@ -129,4 +129,9 @@
     justify-content: space-evenly;
     background-color: #fafafa;
     padding-bottom: 50px;
+}
+
+.links {
+    font-size: 13px;
+    padding-bottom: 10px;
 }

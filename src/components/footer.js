@@ -9,6 +9,7 @@ import number from '../icon/number.png'
 import profile from '../icon/profile.png'
 import mail from '../icon/mail.png'
 import marker from '../icon/marker.png'
+import chains from '../icon/chains.png'
 
 const Footer = () => (
   <div>
@@ -72,7 +73,17 @@ const Footer = () => (
         </div>
       </div>
 
+      <div className={styles.address}>
+        <img src={chains} className={styles.item3item1}></img>
+        <div className={styles.item4item1}>
+          <div className={styles.links}><Link to="http://www.focuscolorado.net/news/articleView.html?idxno=18729">"2018년 돈 벌고 싶으세요?""</Link></div>
+          <div className={styles.links}><Link to="http://www.koreadaily.com/news/read.asp?art_id=5878040">"외환·선물 거래 등록된 전문가 확인을"</Link></div>
+          <div className={styles.links}><Link to="http://dallasktn.com/index.php?mid=board_Vyos29&document_srl=2689">“선물ㆍ외환은 ‘공인된 전문가’와 상담하세요”</Link></div>
+        </div>
+      </div>
+
     </div>
+
 
     <div className={styles.disclosure}>
       Trading futures and options involves substantial risk of loss and is not suitable for all investors. <Link to="/disclosure">Full Disclosure</Link> <br/>
