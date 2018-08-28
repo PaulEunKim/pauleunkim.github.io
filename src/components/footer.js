@@ -10,6 +10,10 @@ import profile from '../icon/profile.png'
 import mail from '../icon/mail.png'
 import marker from '../icon/marker.png'
 import chains from '../icon/chains.png'
+const link1 ='http://www.focuscolorado.net/news/articleView.html?idxno=18729';
+const link2 = 'http://www.koreadaily.com/news/read.asp?art_id=5878040';
+const link3 = 'http://dallasktn.com/index.php?mid=board_Vyos29&document_srl=2689';
+
 
 const Footer = () => (
   <div>
@@ -76,9 +80,9 @@ const Footer = () => (
       <div className={styles.address}>
         <img src={chains} className={styles.item3item1}></img>
         <div className={styles.item4item1}>
-          <div className={styles.links}><Link to="http://www.focuscolorado.net/news/articleView.html?idxno=18729">"2018년 돈 벌고 싶으세요?""</Link></div>
-          <div className={styles.links}><Link to="http://www.koreadaily.com/news/read.asp?art_id=5878040">"외환·선물 거래 등록된 전문가 확인을"</Link></div>
-          <div className={styles.links}><Link to="http://dallasktn.com/index.php?mid=board_Vyos29&document_srl=2689">“선물ㆍ외환은 ‘공인된 전문가’와 상담하세요”</Link></div>
+          <div className={styles.links}><a href={link1}>"2018년 돈 벌고 싶으세요?"</a></div>
+          <div className={styles.links}><a href={link2}>"외환·선물 거래 등록된 전문가 확인을"</a></div>
+          <div className={styles.links}><a href={link3}>“선물ㆍ외환은 ‘공인된 전문가’와 상담하세요”</a></div>
         </div>
       </div>
 
