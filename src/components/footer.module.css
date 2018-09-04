@@ -80,7 +80,7 @@
 }
 
 .item4item1{
-    padding-top: 60px;
+    padding-top: 65px;
 }
 
 .padding {
@@ -134,4 +134,11 @@
 .links {
     font-size: 13px;
     padding-bottom: 10px;
+    padding-left: 10px;
+}
+
+.linkHeader {
+    font-size: 16px;
+    font-weight: 900;
+    padding-bottom: 20px;
 }

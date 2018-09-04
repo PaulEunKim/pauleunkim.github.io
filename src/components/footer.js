@@ -80,6 +80,7 @@ const Footer = () => (
       <div className={styles.address}>
         <img src={chains} className={styles.item3item1}></img>
         <div className={styles.item4item1}>
+          <div className={styles.linkHeader}><b>신문 인터뷰 기사들</b></div>
           <div className={styles.links}><a href={link1}>"2018년 돈 벌고 싶으세요?"</a></div>
           <div className={styles.links}><a href={link2}>"외환·선물 거래 등록된 전문가 확인을"</a></div>
           <div className={styles.links}><a href={link3}>“선물ㆍ외환은 ‘공인된 전문가’와 상담하세요”</a></div>
