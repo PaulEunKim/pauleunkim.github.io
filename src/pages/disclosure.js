@@ -1,6 +1,6 @@
 import React from 'react'
 import Container from '../components/container.js'
-import styles from './index.module.css'
+import styles from './index.module.scss'
 
 const Disclosure = () => (
   <Container>

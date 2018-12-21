@@ -1,5 +1,8 @@
 import React from 'react'
 import Link from 'gatsby-link'
+// import * as Scroll from 'react-scroll';
+// import { Link, Element , Events, animateScroll as scroll, scrollSpy, scroller } from 'react-scroll'
+
 
 const Header = ({ siteTitle }) => (
   <div style={{backgroundColor: 'black'}}>
